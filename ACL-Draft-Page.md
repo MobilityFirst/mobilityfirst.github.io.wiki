@@ -26,9 +26,9 @@ The GNS specifies the following defaults for ACLs.
 * Group members cannot, however, access the fields of the group GUID itself. Group GUIDS give other guids access to OTHER guids fields, not their own (the fields of the group GUID). The original design for group GUIDs fields didn't consider providing access to members. It was more for using the group as a shortcut for specifying access to other GUIDs fields for a bunch of fields. We're looking at changing this.
 
 ## Adding ACLs
-ACLs can be added to a GUID using the `aclAdd` method of the `GNSClientCommands` class. The full method declaration is `aclAdd(AclAccessType accessType, GuidEntry targetGuid, String field, String accesserGuid)`.
+ACLs can be added to a GUID using the [aclAdd](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSClientCommands.html#aclAdd-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-) method of the [GNSClientCommands](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSClientCommands.html) class. The aclAdd method takes the following four parameters:
 
-* `AclAccessType accessType`: One of the four AclAccessTypes `READ_WHITELIST`, `WRITE_WHITELIST`, `READ_BLACKLIST`, `WRITE_BLACKLIST`.
+* `AclAccessType accessType`: One of the four AclAccessTypes `READ_WHITELIST`, `WRITE_WHITELIST`, `READ_BLACKLIST`, `WRITE_BLACKLIST`. This specifies what whitelist/blacklist of the targetGuid will be modified.
 * `GuidEntry targetGuid`: The GUID that the ACL will be added to.
 * `String field`: The field that the ACL will be applied to.
 * `String accesserGuid`: The GUID to add to the ACL.
