@@ -1,6 +1,16 @@
 ## Introduction
 ACLs provide a way to control who has access to what fields. For example a user may want their home automation system and other services they use to see their location on the GNS, but having that information publicly accessible is extremely undesirable. ACLs allow users to specify who can and can't read and write specific fields of their GUID using blacklists and whitelists.
 
+## ACL example
+Start a GNS server. See the Getting Started (link) page for details.
+
+Start the `ClientACLExample` class:
+```
+bin/gpClient.sh edu.umass.cs.gnsclient.examples.ClientACLExample
+```
+
+The source code for reference is available in the `src/edu/umass/cs/gnsclient/examples/` folder of the source release or here (link) on Github.
+
 ## ACL defaults
 
 The GNS specifies the following defaults for ACLs.
