@@ -5,11 +5,17 @@ ACLs provide a way to control who has access to what fields. For example a user 
 Start a GNS server. See the Getting Started (link) page for details.
 
 Start the `ClientACLExample` class:
+
 ```
 bin/gpClient.sh edu.umass.cs.gnsclient.examples.ClientACLExample
 ```
 
-The source code for reference is available in the `src/edu/umass/cs/gnsclient/examples/` folder of the source release or here (link) on Github.
+This class creates two Guids `myGuid` and `phoneGuid` to showcase ACL functionality. As the program executes it prints out what method is called along with the parameters passed. To improve readability some abbreviations are made, for example .getGuid() is not included in the printed statements and the `AclAccessType` prefix is dropped from parameters of the from `AclAccessType.WRITE_WHITELIST`.
+
+The source code is available in the `src/edu/umass/cs/gnsclient/examples/` folder of the source release and [on Github](https://github.com/MobilityFirst/GNS/blob/master/src/edu/umass/cs/gnsclient/examples/ClientACLExample.java).
+
+The following text must still be updated
+-------------------------------
 
 ## ACL defaults
 
