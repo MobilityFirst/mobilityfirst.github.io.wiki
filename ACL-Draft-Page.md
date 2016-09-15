@@ -10,12 +10,9 @@ Start the `ClientACLExample` class:
 bin/gpClient.sh edu.umass.cs.gnsclient.examples.ClientACLExample
 ```
 
-This class creates two Guids `myGuid` and `phoneGuid` to showcase ACL functionality. As the program executes it prints out what method is called along with the parameters passed. To improve readability some abbreviations are made, for example .getGuid() is not included in the printed statements and the `AclAccessType` prefix is dropped from parameters of the from `AclAccessType.WRITE_WHITELIST`.
+This class creates two Guids `guid` and `phoneGuid` to demonstrate ACL functionality. As the program executes it prints out what method is called along with the parameters passed. To improve readability some abbreviations are made, for example .getGuid() is not included in the printed statements and the `AclAccessType` prefix is dropped from parameters of the from `AclAccessType.WRITE_WHITELIST`. 
 
-The source code is available in the `src/edu/umass/cs/gnsclient/examples/` folder of the source release and [on Github](https://github.com/MobilityFirst/GNS/blob/master/src/edu/umass/cs/gnsclient/examples/ClientACLExample.java).
-
-The following text must still be updated
--------------------------------
+The source code is available in the `src/edu/umass/cs/gnsclient/examples/` folder of the source and [on Github](https://github.com/MobilityFirst/GNS/blob/master/src/edu/umass/cs/gnsclient/examples/ClientACLExample.java).
 
 ## ACL defaults
 
@@ -31,7 +28,14 @@ The GNS specifies the following defaults for ACLs.
 
 * Group members cannot, however, access the fields of the group GUID itself. Group GUIDS give other guids access to OTHER guids fields, not their own (the fields of the group GUID). The original design for group GUIDs fields didn't consider providing access to members. It was more for using the group as a shortcut for specifying access to other GUIDs fields for a bunch of fields. We're looking at changing this.
 
-## Adding ACLs
+## ACL Operations
+There are several ACL operations defined in [GNSCommand](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSCommand.html).
+
+
+
+
+# The following is kept for reference and will be removed:
+
 ACLs can be added to a GUID using the [aclAdd](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSClientCommands.html#aclAdd-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-) method of the [GNSClientCommands](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSClientCommands.html) class. The aclAdd method takes the following four parameters:
 
 * `AclAccessType accessType`: One of the four AclAccessTypes `READ_WHITELIST`, `WRITE_WHITELIST`, `READ_BLACKLIST`, `WRITE_BLACKLIST`. This specifies what whitelist/blacklist of the targetGuid will be modified.
