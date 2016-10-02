@@ -17,16 +17,13 @@ The source code is available in the `src/edu/umass/cs/gnsclient/examples/` folde
 ## ACL Operations
 There are three ACL commands that can be issued:
 
-* `aclAdd(AclAccessType accessType, GuidEntry targetGUID, String field, String accesserGUID)` ([javadoc](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSCommand.html#aclAdd-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-))
+* `aclAdd(AclAccessType accessType, GuidEntry targetGUID, String field, String accesserGUID)` ([doc](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSCommand.html#aclAdd-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-))
 
-* `aclGet(AclAccessType accessType,
-                                                                        edu.umass.cs.gnsclient.client.util.GuidEntry targetGUID,
-                                                                        String field,
-                                                                        String querierGUID)` ([javadoc](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSCommand.html#aclGet-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-))
+* `aclGet(AclAccessType accessType, GuidEntry targetGUID, String field, String querierGUID)` ([doc](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSCommand.html#aclGet-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-))
 
-* `` ([javadoc]())
+* `aclRemove(AclAccessType accessType, GuidEntry targetGUID, String field, String accesserGUID)` ([doc](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnsclient/client/GNSCommand.html#aclRemove-edu.umass.cs.gnscommon.AclAccessType-edu.umass.cs.gnsclient.client.util.GuidEntry-java.lang.String-java.lang.String-))
 
-([javadoc]())
+The AclAccessType ([doc](https://mobilityfirst.github.io/GNS/doc/edu/umass/cs/gnscommon/AclAccessType.html)) specifies the read/write whitelist/blacklist that is being modified or read.
 
 ## ACL defaults
 
